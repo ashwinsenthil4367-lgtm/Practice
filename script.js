@@ -3,6 +3,7 @@ const nameInput = document.querySelector("#student-name");
 const departmentInput = document.querySelector("#department");
 const studentList = document.querySelector("#student-list");
 const emptyMessage = document.querySelector("#empty-message");
+const clearAllButton = document.querySelector("#clear-all-button");
 
 studentForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -26,6 +27,13 @@ studentForm.addEventListener("submit", (event) => {
   studentItem.append(name, departmentDetails);
   studentList.append(studentItem);
   emptyMessage.hidden = true;
+  clearAllButton.disabled = false;
   studentForm.reset();
   nameInput.focus();
+});
+
+clearAllButton.addEventListener("click", () => {
+  studentList.replaceChildren();
+  emptyMessage.hidden = false;
+  clearAllButton.disabled = true;
 });

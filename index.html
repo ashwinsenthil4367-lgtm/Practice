@@ -40,7 +40,12 @@
         </form>
 
         <section class="students-section" aria-labelledby="students-heading">
-          <h2 id="students-heading">Students</h2>
+          <div class="students-header">
+            <h2 id="students-heading">Students</h2>
+            <button id="clear-all-button" class="clear-button" type="button" disabled>
+              Clear All
+            </button>
+          </div>
           <p id="empty-message" class="empty-message">No students added yet.</p>
           <ul id="student-list" class="student-list" aria-live="polite"></ul>
         </section>

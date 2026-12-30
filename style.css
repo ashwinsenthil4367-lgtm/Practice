@@ -81,6 +81,12 @@ button:hover {
   background: #1d4ed8;
 }
 
+button:disabled {
+  background: #cbd5e1;
+  color: #475569;
+  cursor: not-allowed;
+}
+
 button:focus-visible {
   outline: 3px solid rgb(37 99 235 / 35%);
   outline-offset: 2px;
@@ -92,9 +98,33 @@ button:focus-visible {
   border-top: 1px solid #e2e8f0;
 }
 
+.students-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
 h2 {
-  margin: 0 0 14px;
+  margin: 0;
   font-size: 1.15rem;
+}
+
+.clear-button {
+  padding: 8px 12px;
+  background: #e2e8f0;
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+.clear-button:hover:not(:disabled) {
+  background: #cbd5e1;
+}
+
+.clear-button:disabled {
+  background: #f1f5f9;
+  color: #94a3b8;
 }
 
 .empty-message {
