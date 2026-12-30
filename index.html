@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Details</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <section class="card" aria-labelledby="page-title">
+        <h1 id="page-title">Student Details</h1>
+
+        <form id="student-form">
+          <div class="field">
+            <label for="student-name">Student name</label>
+            <input
+              id="student-name"
+              name="studentName"
+              type="text"
+              autocomplete="name"
+              placeholder="Enter student name"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="department">Department</label>
+            <input
+              id="department"
+              name="department"
+              type="text"
+              placeholder="Enter department"
+              required
+            />
+          </div>
+
+          <button type="submit">Add Student</button>
+        </form>
+
+        <section class="students-section" aria-labelledby="students-heading">
+          <h2 id="students-heading">Students</h2>
+          <p id="empty-message" class="empty-message">No students added yet.</p>
+          <ul id="student-list" class="student-list" aria-live="polite"></ul>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
